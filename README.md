@@ -14,13 +14,11 @@ Este repositorio funciona como bitácora y portafolio digital para el seguimient
 
 ### Unidad 1: Fundamentos y Requerimientos
 * [Carpeta Unidad 1](https://drive.google.com/drive/folders/1Bsa7dbtuINrs9cWf2S3zjhnkKK9J3bpv?usp=drive_link)
-  * *Contenido:* Definición de equipos, especificación de funcionalidades, historias de usuario y casos de uso, Investigación sobre repositorios de software, justificación de arquitectura y control de versiones.
+  
 
 
 ### Unidad 2:
-* *Próximamente.*
-
----
+* [Carpeta Unidad 2](https://drive.google.com/drive/folders/1f3SDCx8b4uD_Q-SV3TqtU-UltpCl8-Qq)
 
 ## Herramientas Utilizadas
 * **Gestión de Archivos:** Google Drive

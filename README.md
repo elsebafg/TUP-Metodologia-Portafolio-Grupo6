@@ -12,9 +12,9 @@ Este repositorio funciona como bitácora y portafolio digital para el seguimient
 Aquí se encuentran los enlaces a los documentos oficiales alojados en Google Drive:
 
 ### Unidad 1: Fundamentos y Requerimientos
-* [Trabajo Práctico Unidad 1 - Parte 1 (PDF)](https://drive.google.com/drive/folders/1Bsa7dbtuINrs9cWf2S3zjhnkKK9J3bpv?usp=drive_link)
+* [Carpeta Unidad 1](https://drive.google.com/drive/folders/1Bsa7dbtuINrs9cWf2S3zjhnkKK9J3bpv?usp=drive_link)
   * *Contenido:* Definición de equipos, especificación de funcionalidades, historias de usuario y casos de uso, Investigación sobre repositorios de software, justificación de arquitectura y control de versiones.
-* [Estudio de Requerimientos - Actividad 1]
+
 
 ### Unidad 2:
 * *Próximamente.*

@@ -9,7 +9,8 @@ Este repositorio funciona como bitácora y portafolio digital para el seguimient
 
 ## Índice de Trabajos Prácticos
 
-Aquí se encuentran los enlaces a los documentos oficiales alojados en Google Drive:
+* [Aquí se encuentran los enlaces a los documentos oficiales alojados en Google Drive:](https://drive.google.com/drive/folders/1cG-aCblExh9yGQE8IzUTZXIUte3XuKzB?usp=drive_link)
+
 
 ### Unidad 1: Fundamentos y Requerimientos
 * [Carpeta Unidad 1](https://drive.google.com/drive/folders/1Bsa7dbtuINrs9cWf2S3zjhnkKK9J3bpv?usp=drive_link)

@@ -1,4 +1,4 @@
-# 📚 Portafolio Digital - Metodología de Sistemas II
+# Portafolio Digital - Metodología de Sistemas II
 
 **Tecnicatura Universitaria en Programación**  
 **Grupo 6:** Valentino Borchichi y Sebastián Flores
@@ -7,7 +7,7 @@ Este repositorio funciona como bitácora y portafolio digital para el seguimient
 
 ---
 
-## 📂 Índice de Trabajos Prácticos
+## Índice de Trabajos Prácticos
 
 Aquí se encuentran los enlaces a los documentos oficiales alojados en Google Drive:
 
@@ -21,7 +21,10 @@ Aquí se encuentran los enlaces a los documentos oficiales alojados en Google Dr
 
 ---
 
-## 🛠️ Herramientas Utilizadas
+## Herramientas Utilizadas
 * **Gestión de Archivos:** Google Drive
 * **Control de Versiones y Documentación:** Git & GitHub
 * **Metodología:** Scrum
+
+**  Tablero Kanban del Proyecto (Jira)
+Enlace (https://valentinoborchichi.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiZDlkMjA3MmU4NTBhNDMzMThkNmY4MzQ2M2JlMzU5ODAiLCJwIjoiaiJ9)
